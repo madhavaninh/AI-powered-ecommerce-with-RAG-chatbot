@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase | Online Store</title>
+<link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            Shop<span>Ease.</span>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <div class="nav-right">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <a href="cart.html" class="cart-btn">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </a>
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+            <a href="register.html" class="login-btn" >Register</a>
+
+        </div>
+
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tag">NEW COLLECTION 2026</p>
+
+            <h1>Discover products<br>
+                <span>you'll love.</span>
+            </h1>
+
+            <p class="hero-description">
+                Find the perfect products for your everyday lifestyle.
+                Shop smarter and enjoy a seamless shopping experience.
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Shop Now →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+                alt="Shopping collection"
+            >
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+
+        <h2>Shop by Category</h2>
+
+        <div class="category-list">
+
+            <button class="category-btn active" data-category="All">
+                All Products
+            </button>
+
+            <button class="category-btn" data-category="Electronics">
+                Electronics
+            </button>
+
+            <button class="category-btn" data-category="Fashion">
+                Fashion
+            </button>
+
+            <button class="category-btn" data-category="Accessories">
+                Accessories
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+
+        <div class="section-header">
+
+            <div>
+                <p class="tag">OUR COLLECTION</p>
+                <h2>Popular Products</h2>
+            </div>
+
+            <p>Explore our latest collection</p>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <!-- Products will load from backend -->
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>ShopEase.</h2>
+
+        <p>Your everyday shopping destination.</p>
+
+        <p>© 2026 ShopEase. All rights reserved.</p>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

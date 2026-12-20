@@ -1,0 +1,199 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: #100b20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    color: white;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 1150px;
+    min-height: 690px;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    background:#ffc6c6;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 25px 80px rgba(0,0,0,0.5);
+    padding: 65px;
+}
+
+/* Register image panel */
+.auth-container::before {
+    content: "JOIN THE\A SHOPPING\A REVOLUTION.\A\A Create your account and unlock a better shopping experience.";
+    white-space: pre-line;
+    grid-column: 2;
+    grid-row: 1 / span 6;
+    min-height: 560px;
+    display: flex;
+    align-items: end;
+    padding: 45px;
+    border-radius: 22px;
+    font-size: 29px;
+    /* font-weight: 800; */
+    line-height: 1.5;
+    letter-spacing: 1px;
+    background:
+        linear-gradient(0deg, rgba(15,8,35,0.95), rgba(15,8,35,0.05)),
+        url("/images/Male\ customer\ wheeling\ shopping\ cart\ to\ cash\ register.jpg") center/cover no-repeat;
+}
+
+/* Form content */
+.auth-container h1,
+.auth-container h2,
+.auth-container form,
+.auth-container #message,
+.auth-container p,
+.auth-container > a {
+    grid-column: 1;
+    margin-right: 45px;
+}
+
+.auth-container h1 {
+    grid-row: 1;
+    color:#000000;
+    font-size: 32px;
+    /* font-weight: 900; */
+}
+.auth-container h1 span{
+        color:#ff007b;
+}
+.auth-container h2 {
+    grid-row: 2;
+  
+    font-size: 34px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.auth-container form {
+    grid-row: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 17px 19px;
+    border-radius: 12px;
+    border: 1px solid pink;
+    background: #ff007b;
+    color: white;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.auth-container input::placeholder {
+    color: #f3cfcf;
+}
+
+.auth-container input:focus {
+    border-color: #d9a4ff;
+    box-shadow: 0 0 0 4px rgba(217,164,255,0.13);
+}
+
+.auth-container button {
+    padding: 17px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #c82589,#ff007b);
+    color: #1b1030;
+    font-size: 17px;
+    /* font-weight: 800; */
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(166,107,255,0.3);
+}
+
+.auth-container #message {
+    grid-row: 4;
+    margin-top: 12px;
+    color: #000000;
+    font-size: 14px;
+}
+
+.auth-container p {
+    grid-row: 5;
+    margin-top: 20px;
+    color: #000000;
+    font-size: 14px;
+}
+
+.auth-container p a,
+.auth-container > a {
+    color: #ff007b;
+    margin-bottom: 120px;
+    text-decoration: none;
+    /* font-weight: 700; */
+}
+
+.auth-container p a:hover,
+.auth-container > a:hover {
+    color: white;
+}
+
+.auth-container > a {
+    grid-row: 6;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Mobile responsive */
+@media (max-width: 800px) {
+    body {
+        padding: 15px;
+    }
+
+    .auth-container {
+        max-width: 500px;
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .auth-container::before {
+        grid-column: 1;
+        grid-row: 1;
+        min-height: 230px;
+        padding: 25px;
+        font-size: 21px;
+        margin-bottom: 30px;
+    }
+
+    .auth-container h1,
+    .auth-container h2,
+    .auth-container form,
+    .auth-container #message,
+    .auth-container p,
+    .auth-container > a {
+        grid-column: 1;
+        margin-right: 0;
+    }
+
+    .auth-container h1 { grid-row: 2; }
+    .auth-container h2 { grid-row: 3; }
+    .auth-container form { grid-row: 4; }
+    .auth-container #message { grid-row: 5; }
+    .auth-container p { grid-row: 6; }
+    .auth-container > a { grid-row: 7; }
+}

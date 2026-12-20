@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>ShopEase.</h2>
+        <a href="cart.html">Back to Cart</a>
+    </nav>
+
+    <section class="checkout-section">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-container">
+
+            <div class="checkout-form">
+
+                <h2>Delivery Details</h2>
+
+                <p id="userName"></p>
+
+                <form id="checkoutForm">
+
+                    <label for="address">Delivery Address</label>
+
+                    <textarea
+                        id="address"
+                        placeholder="Enter your full delivery address"
+                        required
+                        rows="5"
+                    ></textarea>
+
+                    <button type="submit">
+                        Place Order
+                    </button>
+
+                </form>
+
+                <p id="checkoutMessage"></p>
+
+            </div>
+
+            <div class="checkout-summary">
+
+                <h2>Order Summary</h2>
+
+                <div id="checkoutItems"></div>
+
+                <hr>
+
+                <h3>Total: ₹<span id="checkoutTotal">0</span></h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/cart.js"></script>
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>
